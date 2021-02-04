@@ -32,7 +32,7 @@ This page documents important links and readings on Computational Social Science
 
 ## SAGE 
 - 39 women doing amazing research in computational social science https://ocean.sagepub.com/blog/2018/9/28/39-women-doing-amazing-research-in-computational-social-science  
-- 
+- SAGE ocean - Enabling social scientists to work with BIG DATA & TECHNOLOGY  https://ocean.sagepub.com/
 
 ## Journal of Computational Social Science  
 - https://www.springer.com/journal/42001  
