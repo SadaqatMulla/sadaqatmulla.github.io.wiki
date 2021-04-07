@@ -33,3 +33,5 @@ Guidance on building better digital services in government
 # Accessibility tools
 1. https://web.guidelines.gov.in/tools-and-resources  
 
+# Website Inclusivity Statement  
+- https://writing.wisc.edu/inclusivitystatement/
