@@ -9,5 +9,8 @@ https://youtu.be/i6xRTZrZNBk?feature=shared
 ## 2. The Philosophy Foundation
 https://www.philosophy-foundation.org/ 
 
-## 3. P4C cooperative 
+## 3. P4C Resources (Free)
+https://www.thephilosophyman.com/free-p4c-resources 
+
+## 4. P4C cooperative (Paid)
 https://p4c.com/ 
