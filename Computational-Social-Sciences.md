@@ -16,8 +16,13 @@ This page documents important links and readings on Computational Social Science
 - two-week which focuses on ecosystems in 2024
 ### fully-virtual [Complexity Interactive](https://www.santafe.edu/engage/learn/courses/complexity-interactive)  
 - is a two-week, part-time commitment that allows you to balance work and other responsibilities with your study of complex systems.  
-### Postdoctoral Fellowship(https://www.santafe.edu/research/fellowships/overview).
+### [Postdoctoral Fellowship](https://www.santafe.edu/research/fellowships/overview).
 - education@santafe.edu  
+### SFI's [Complexity Global School for Emerging Political Economies](https://www.santafe.edu/info/2023-complexity-global-school/about?passKey=5e453325-48ec-415b-b96d-ff3c7ee42931)  
+- 2023: Dec 2023 Complexity Global School (CGS) is a collaboration between the Indian Institute of Technology Bombay (IITB) in India, the Santa Fe Institute (SFI) in the USA, and the University of the Witwatersrand (Wits) in South Africa.  
+https://www.complexityexplorer.org/news/149-complexity-global-school-netlogo-research-study  
+- 2024: July 2024 Complexity Global School (CGS) is a collaboration between la Universidad de los Andes in Bogota, Colombia, and the Santa Fe Institute (SFI) in the USA.  
+https://www.santafe.edu/info/2024-complexity-global-school/overview 
 
 ### [Graduate Workshop in Computational Social Science](https://www.santafe.edu/engage/learn/schools/graduate-workshop-computational-social-science-mod)  
 - two-week program in Santa Fe.
