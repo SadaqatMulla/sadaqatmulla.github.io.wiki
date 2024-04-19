@@ -18,7 +18,7 @@ This page documents important links and readings on Computational Social Science
 - ** Fees:  $4,500 **  
 
 
-### [Complexity-GAINs international summer school](https://santafe.edu/engage/learn/programs/complexity-gains-international-summer-school)
+### [Complexity-GAINs international summer school](https://www.santafe.edu/engage/learn/programs/complexity-gains-international-school)
 - two-week which focuses on ecosystems in 2024
 ### fully-virtual [Complexity Interactive](https://www.santafe.edu/engage/learn/courses/complexity-interactive)  
 - is a two-week, part-time commitment that allows you to balance work and other responsibilities with your study of complex systems.  
