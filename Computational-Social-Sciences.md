@@ -4,6 +4,8 @@ This page documents important links and readings on Computational Social Science
 ## CSS Boot Camp:A beginners guide to the technology  
 - https://sicss.io/boot_camp/  
 - Introduction to Complexity course https://www.complexityexplorer.org/courses/185-introduction-to-complexity 
+- Introduction to Agent-Based Modeling https://www.complexityexplorer.org/courses/171-introduction-to-agent-based-modeling 
+
 # 1. Courses/institutions working on CSS  
 
 ## Santa Fe Institute  
