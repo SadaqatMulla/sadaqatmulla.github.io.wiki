@@ -93,8 +93,8 @@ https://arxiv.org/abs/2008.12372v1
 https://www.researchgate.net/publication/227897997_Computational_Social_Science
 
 # Misc events/call for in CSS  
-## The Complexity Global School for Emerging Political Economies July 2024 
-**The July 2024 Complexity Global School is a collaboration between the [Santa Fe Institute](https://www.santafe.edu/) in the USA, and la [Universidad de los Andes](https://uniandes.edu.co/) in Colombia.**
+## The Complexity Global School for Emerging Political Economies July 2024   
+The July 2024 Complexity Global School is a collaboration between the [Santa Fe Institute](https://www.santafe.edu/) in the USA, and la [Universidad de los Andes](https://uniandes.edu.co/) in Colombia.  
 **Apply by April 22nd, 2024.**  https://apply-sfi.smapply.org/prog/2024_complexity_global_school/ 
 - https://www.santafe.edu/info/2024-complexity-global-school/overview 
 The in-person portion of the school will run from Sunday, July 21, to Saturday, August 3. This in-person portion is intense, and students will not have time for outside work during these 13 days. The in-person portion of the school will focus on lectures, discussions with lecturers and peers, and the formation of project groups. From August 4th, 2024, to November 5th, 2024, there will be a less intensive virtual portion of the school. During this period, students will virtually collaborate with their selected group to finish their projects. 
