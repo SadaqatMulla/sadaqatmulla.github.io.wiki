@@ -1,9 +1,9 @@
 This page documents important links and readings on Computational Social Sciences.
  
-# 0. CSS Toolkit
+# 0. CSS Toolkit for beginners
 ## CSS Boot Camp:A beginners guide to the technology  
 - https://sicss.io/boot_camp/  
-
+- Introduction to Complexity course https://www.complexityexplorer.org/courses/185-introduction-to-complexity 
 # 1. Courses/institutions working on CSS  
 
 ## Santa Fe Institute  
@@ -19,7 +19,7 @@ This page documents important links and readings on Computational Social Science
 
 ### [Graduate Workshop in Computational Social Science](https://www.santafe.edu/engage/learn/schools/graduate-workshop-computational-social-science-mod)  
 - two-week program in Santa Fe.
-- for scholars of the social sciences looking to include computational approaches in your research  
+- for scholars of the social sciences looking to include computational approaches in your research    
 
 ## Masters in Computational Social Sciences at Uni of Chicago
 - https://macss.uchicago.edu/   
@@ -38,6 +38,7 @@ This page documents important links and readings on Computational Social Science
 ### CSS summer schools in India  
 - SICSS-India | July 11 to July 25, 2022 | IIIT Hyderabad https://sicss.io/2022/india/   
 - SISS Delhi | June 13 to June 17, 2022 | Ashoka University & CSIR-Central Scientific Instruments Organisation https://sicss.io/2022/delhi/apply 
+
 
 # 2. CSS Resources  
 
@@ -89,5 +90,17 @@ https://arxiv.org/abs/2008.12372v1
 4. Computational Social Science
 https://www.researchgate.net/publication/227897997_Computational_Social_Science
 
-# Examples of CSS  
-## 
+# Misc events/call for in CSS  
+## The Complexity Global School for Emerging Political Economies July 2024 
+**The July 2024 Complexity Global School is a collaboration between the [Santa Fe Institute](https://www.santafe.edu/) in the USA, and la [Universidad de los Andes](https://uniandes.edu.co/) in Colombia.**
+**Apply by April 22nd, 2024.**  https://apply-sfi.smapply.org/prog/2024_complexity_global_school/ 
+- https://www.santafe.edu/info/2024-complexity-global-school/overview 
+The in-person portion of the school will run from Sunday, July 21, to Saturday, August 3. This in-person portion is intense, and students will not have time for outside work during these 13 days. The in-person portion of the school will focus on lectures, discussions with lecturers and peers, and the formation of project groups. From August 4th, 2024, to November 5th, 2024, there will be a less intensive virtual portion of the school. During this period, students will virtually collaborate with their selected group to finish their projects. 
+
+## Call for Participants [NetLogo](https://ccl.northwestern.edu/netlogo/) Research Study
+Are you an adult interested in learning NetLogo, or interested in an AI-based interface to NetLogo?
+The [CCL Lab](https://ccl.northwestern.edu/) at Northwestern University is conducting a research study & invites you to participate! There is no limit on how much prior knowledge you have about NetLogo.
+
+This project has been approved by the Institutional Review Board (IRB) at Northwestern University. The principal investigator is [Uri Wilensky](http://ccl.northwestern.edu/staff.shtml). They are seeking adult participants for a one-hour interview study. 
+
+Follow this link to access the screening survey & learn more about the study: [https://tinyurl.com/netlogoai](https://sesp.az1.qualtrics.com/jfe/form/SV_cGwhULNfEnHkNV4)
