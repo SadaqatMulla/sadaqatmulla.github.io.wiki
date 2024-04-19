@@ -9,9 +9,15 @@ This page documents important links and readings on Computational Social Science
 # 1. Courses/institutions working on CSS  
 
 ## Santa Fe Institute  
-- https://www.santafe.edu/engage/learn/overview   
+- Overview of study offerings https://www.santafe.edu/engage/learn/overview   
+- FAQs https://www.santafe.edu/engage/learn/faq#CSSSFAQs 
 ### [Complex Systems Summer School](https://www.santafe.edu/engage/learn/schools/sfi-complex-systems-summer-school)  
-- SFI's hallmark training program in Santa Fe. four-week intensive.
+- SFI's hallmark training program in Santa Fe. four-week intensive.  
+- The Complex Systems Summer School (CSSS) is a four-week school designed to give participants a broad overview of complexity science and exposure to people in many different fields. It is focused on lectures and transdisciplinary group projects. CSSS has about 50 participants.  
+- **Dates: June 9 - July 5, 2024 (CSSS application process usually runs from late October through January)**  
+- ** Fees:  $4,500 **  
+
+
 ### [Complexity-GAINs international summer school](https://santafe.edu/engage/learn/programs/complexity-gains-international-summer-school)
 - two-week which focuses on ecosystems in 2024
 ### fully-virtual [Complexity Interactive](https://www.santafe.edu/engage/learn/courses/complexity-interactive)  
@@ -25,8 +31,11 @@ https://www.complexityexplorer.org/news/149-complexity-global-school-netlogo-res
 https://www.santafe.edu/info/2024-complexity-global-school/overview 
 
 ### [Graduate Workshop in Computational Social Science](https://www.santafe.edu/engage/learn/schools/graduate-workshop-computational-social-science-mod)  
+- for scholars of the social sciences looking to include computational approaches in your research  
+- The Graduate Workshop in Computational Social Science (GWCSS) is a focused two-week program. It accepts 10 Ph.D. students working in the social sciences. There are lectures, but the majority of the program provides students with the opportunity to learn to model complex systems in their current area of research.  
 - two-week program in Santa Fe.
-- for scholars of the social sciences looking to include computational approaches in your research    
+- **Dates: Jun 30 2024-Jul 12 2024**  
+- **Registration fee: $2,475**
 
 ## Masters in Computational Social Sciences at Uni of Chicago
 - https://macss.uchicago.edu/   
