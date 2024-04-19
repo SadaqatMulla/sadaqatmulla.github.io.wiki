@@ -1,6 +1,25 @@
 This page documents important links and readings on Computational Social Sciences.
+ 
+# 0. CSS Toolkit
+## CSS Boot Camp:A beginners guide to the technology  
+- https://sicss.io/boot_camp/  
 
-# Courses/institutions working on CSS  
+# 1. Courses/institutions working on CSS  
+
+## Santa Fe Institute  
+- https://www.santafe.edu/engage/learn/overview   
+### [Complex Systems Summer School](https://www.santafe.edu/engage/learn/schools/sfi-complex-systems-summer-school)  
+- SFI's hallmark training program in Santa Fe. four-week intensive.
+### [Complexity-GAINs international summer school](https://santafe.edu/engage/learn/programs/complexity-gains-international-summer-school)
+- two-week which focuses on ecosystems in 2024
+### fully-virtual [Complexity Interactive](https://www.santafe.edu/engage/learn/courses/complexity-interactive)  
+- is a two-week, part-time commitment that allows you to balance work and other responsibilities with your study of complex systems.  
+### Postdoctoral Fellowship(https://www.santafe.edu/research/fellowships/overview).
+- education@santafe.edu  
+
+### [Graduate Workshop in Computational Social Science](https://www.santafe.edu/engage/learn/schools/graduate-workshop-computational-social-science-mod)  
+- two-week program in Santa Fe.
+- for scholars of the social sciences looking to include computational approaches in your research  
 
 ## Masters in Computational Social Sciences at Uni of Chicago
 - https://macss.uchicago.edu/   
@@ -16,7 +35,16 @@ This page documents important links and readings on Computational Social Science
 ## Summer Institutes in Computational Social Science (SICSS)  
 - https://sicss.io/ 
 - Brings together graduate students, postdoctoral researchers, and junior faculty for 2 weeks of intensive study and interdisciplinary research
-- 
+### CSS summer schools in India  
+- SICSS-India | July 11 to July 25, 2022 | IIIT Hyderabad https://sicss.io/2022/india/   
+- SISS Delhi | June 13 to June 17, 2022 | Ashoka University & CSIR-Central Scientific Instruments Organisation https://sicss.io/2022/delhi/apply 
+
+# 2. CSS Resources  
+
+## Santa Fe Institute
+### https://www.complexityexplorer.org/ 
+- guide to start exploring CE https://www.santafe.edu/engage/learn/complexity-explorer 
+
 
 ## http://codingsocialscience.org/  
 - This book on Understanding and doing computational social science is currently under development.
@@ -40,8 +68,6 @@ This page documents important links and readings on Computational Social Science
 - https://www.microsoft.com/en-us/research/theme/computational-social-science/ 
 
 
-
-
 ## SAGE 
 - 39 women doing amazing research in computational social science https://ocean.sagepub.com/blog/2018/9/28/39-women-doing-amazing-research-in-computational-social-science  
 - SAGE ocean - Enabling social scientists to work with BIG DATA & TECHNOLOGY  https://ocean.sagepub.com/
@@ -50,7 +76,7 @@ This page documents important links and readings on Computational Social Science
 - https://www.springer.com/journal/42001  
 
 
-# Misc Articles on CSS
+## Misc Articles on CSS
 1. Computational social science: Obstacles and opportunities (DOI: 10.1126/science.aaz8170)
 https://science.sciencemag.org/content/369/6507/1060  
 2. Metzler, K., Kim, D. A., Allum, N., & Denman, A. (2016). Who is doing
