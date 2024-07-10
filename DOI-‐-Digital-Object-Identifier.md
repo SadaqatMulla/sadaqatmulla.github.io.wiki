@@ -6,7 +6,10 @@ DOI Foundation governs the Digital Object Identifier (DOI) system on behalf of t
 For data or unpublished works (such as preprints):
 You can upload your work to a repository that provides DOIs. These can include disciplinary repositories like [CORE- Humanities Commons](https://mla.hcommons.org/core/) or [bioRxiv](https://www.biorxiv.org/), interdisciplinary options like [OSF](https://osf.asu.edu/), or data-specific repositories like [DRYAD](https://datadryad.org/). This [library guide](https://libguides.asu.edu/openaccess/OArepositories) has more information about choosing an appropriate repository.
 
-## 2.2 DOI FAQs and Hhandbook  
+## 2.2 ResearchGate DOIs
+https://help.researchgate.net/hc/en-us/articles/14293044585745-ResearchGate-DOIs 
+
+## 2.3 DOI FAQs and Hhandbook  
 https://www.doi.org/the-identifier/resources/faqs 
 
 # Open Access - an ASU Library guide to open access  
