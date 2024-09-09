@@ -5,6 +5,7 @@ This page documents important links and readings on Computational Social Science
 - https://sicss.io/boot_camp/  
 - Introduction to Complexity course https://www.complexityexplorer.org/courses/185-introduction-to-complexity 
 - Introduction to Agent-Based Modeling https://www.complexityexplorer.org/courses/171-introduction-to-agent-based-modeling 
+- Foundations and Applications of Humanities Analytics https://www.complexityexplorer.org/courses/162-foundations-applications-of-humanities-analytics 
 
 # 1. Courses/institutions working on CSS  
 
