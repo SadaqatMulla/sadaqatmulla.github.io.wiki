@@ -40,6 +40,21 @@ https://www.santafe.edu/info/2024-complexity-global-school/overview
 - **Dates: Jun 30 2024-Jul 12 2024**  
 - **Registration fee: $2,475**
 
+## SynoSys The Center Synergy of Systems at TU Dresden  
+- https://synosys.github.io/ 
+- [Dirk Brockmann](https://synosys.github.io/authors/dirk/) is the director of SynoSys and also creator of http://complexity-explorables.org/ 
+
+## Northwestern University  
+### Northwestern Institute on Complex Systems (NICO)  
+- https://www.nico.northwestern.edu/  
+
+### The Center for Connected Learning and Computer-Based Modeling
+- http://ccl.northwestern.edu  
+- houses NetLogo
+
+### TIDAL Lab Tangible Interaction Design and Learning Laboratory
+- https://tidal.northwestern.edu/ 
+
 ## Masters in Computational Social Sciences at Uni of Chicago
 - https://macss.uchicago.edu/   
 - https://macss.uchicago.edu/content/computation-workshop  
@@ -64,6 +79,24 @@ https://www.santafe.edu/info/2024-complexity-global-school/overview
 ## Santa Fe Institute
 ### https://www.complexityexplorer.org/ 
 - guide to start exploring CE https://www.santafe.edu/engage/learn/complexity-explorer 
+- [NetLogo Tutorial Series](https://www.nickbenn.com/sites/default/files/projects/documents/Core%20Concepts%20%28English%29.pdf)
+- Santa Fe Institute Summer Internship/Mentorship (SIM) and Summer Complexity and Modeling Program (CaMP) for high school students; 
+- New Mexico Supercomputing Challenge;
+- Project GUTS;
+- New Mexico Computer Science For All (CS4All).
+
+## Complexity Explorables https://complexity-explorables.org/  
+- A collection of interactive explorable explanations of complex systems
+
+## NetLogo https://ccl.northwestern.edu/netlogo/  
+- NetLogo Modeling Commons https://modelingcommons.org/ 
+- 
+## NetTango Web https://ccl.northwestern.edu/nettangoweb/ 
+- Domain-centric block-based programming, powered by NetLogo Web  
+- [NetTango Tutorial](https://ccl.northwestern.edu/nettangoweb/tutorial/)
+
+## CT-STEM https://ct-stem.northwestern.edu/  
+- Computational tools for STEM education are free curricular resources including computational thinking lessons, assessments, and technology.
 
 
 ## http://codingsocialscience.org/  
