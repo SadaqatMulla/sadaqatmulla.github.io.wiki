@@ -1,5 +1,7 @@
 # 1. DOI Foundation https://www.doi.org/  
 DOI Foundation governs the Digital Object Identifier (DOI) system on behalf of the agencies who manage DOI registries and provide services to their respective communities.
+## 1.1 DOI FAQs and Handbook  
+https://www.doi.org/the-identifier/resources/faqs 
 
 # 2. How do I create Digital Object Identifier (DOI) for my materials?  
 ## 2.1 https://askalibrarian.asu.edu/faq/223810 
@@ -9,8 +11,13 @@ You can upload your work to a repository that provides DOIs. These can include d
 ## 2.2 ResearchGate DOIs
 https://help.researchgate.net/hc/en-us/articles/14293044585745-ResearchGate-DOIs 
 
-## 2.3 DOI FAQs and Hhandbook  
-https://www.doi.org/the-identifier/resources/faqs 
+## 2.3 Creating DOI through Zenodo  
+1. Go to [zenodo.org](https://zenodo.org/)
+2. Create an account if you do not already have one.
+3. Upload your paper and fill in the necessary metadata.
+4. Once uploaded, Zenodo will automatically generate a DOI for your paper.  
+Reference:  [Zenodo Help Document](https://help.zenodo.org/docs/get-started/quickstart/ )
+
 
 # Open Access - an ASU Library guide to open access  
 https://libguides.asu.edu/openaccess/OArepositories  
